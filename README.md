@@ -32,6 +32,7 @@
 ## ⚙ Latest Projects
 | Projects | Description |
 | ----------- | ----------- |
+| [Advance Agentic RAG Chat ](https://github.com/Haniff-Toha/devx-a1-document-intelligence) | RAG and Document processor combining all advance RAG Algorithm, Vector + Hybrid Search, Reranker, RFF Scoring, Graph Search, and Evaluator Agent, cite the answer to lines sentence position in documents  |
 | [Kaix - AI Tech Talent Development App ](https://github.com/Haniff-Toha/kaix-ai-tech-talent-dev) | Indonesia's AI tech Talent Development App for stundents or individuals who want to keep up with tech skill's update |
 | [EShoppay - E-Commerce Business Application Springrest ](https://github.com/Haniff-Toha/challenge_codeID_MH) | Back-end Engineer Bootcamp Project for E-Commerce and HR-Payroll business application |
 | [Brain MRI Alzheimer Classification ](https://github.com/Haniff-Toha/DataScience_Portofolio/tree/main/Alzheimer_Disease_Brain_MRI_Image_Classification) | Develop Machine Learning Pipelines and Web app to predict Alzheimer disease based on Brain MRI Imgaes |
